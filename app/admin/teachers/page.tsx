@@ -76,6 +76,9 @@ export default function AdminTeachersPage() {
         { id: "att-1", teacher_id: "tch-1", date: currentToday, status: "present" },
         { id: "att-2", teacher_id: "tch-2", date: currentToday, status: "present" },
         { id: "att-3", teacher_id: "tch-3", date: currentToday, status: "late" },
+        { id: "att-4", teacher_id: "tch-4", date: currentToday, status: "present" },
+        { id: "att-5", teacher_id: "tch-5", date: currentToday, status: "present" },
+        { id: "att-6", teacher_id: "tch-6", date: currentToday, status: "half_day" },
       ]);
     }, 0);
     return () => clearTimeout(id);

@@ -57,7 +57,7 @@ export default function LoginPage() {
             id="code"
             label="School Code"
             type="text"
-            placeholder="e.g. NBC-2026"
+            placeholder="e.g. SVS-2083"
             value={code}
             onChange={(e) => setCode(e.target.value)}
             required
@@ -87,7 +87,7 @@ export default function LoginPage() {
             id="email"
             label="Email"
             type="email"
-            placeholder="name@northbridge.edu"
+            placeholder="admin@sagarmathavidya.edu.np"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             required

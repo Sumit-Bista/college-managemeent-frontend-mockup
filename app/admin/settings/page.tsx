@@ -33,14 +33,14 @@ type SavedResult = {
 export default function AdminSettingsPage() {
   const { t } = usePrefs();
 
-  const [schoolName, setSchoolName] = useState("");
-  const [schoolNameNepali, setSchoolNameNepali] = useState("");
-  const [dateOfEstablishment, setDateOfEstablishment] = useState("");
+  const [schoolName, setSchoolName] = useState("Sagarmatha Vidya Sadan");
+  const [schoolNameNepali, setSchoolNameNepali] = useState("सगरमाथा विद्या सदन");
+  const [dateOfEstablishment, setDateOfEstablishment] = useState("1998-04-15");
   const [status, setStatus] = useState("active");
 
   const [subType, setSubType] = useState("one_to_plus_two");
   const [subStatus, setSubStatus] = useState("active");
-  const [renewalDate, setRenewalDate] = useState("");
+  const [renewalDate, setRenewalDate] = useState("2027-04-13");
 
   const [saved, setSaved] = useState<SavedResult | null>(null);
 

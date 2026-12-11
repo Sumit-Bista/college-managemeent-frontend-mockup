@@ -44,7 +44,7 @@ export default function StudentProfilePage() {
           <div className="grid gap-3 p-5 text-sm">
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-                Northbridge College · Kathmandu
+                Sagarmatha Vidya Sadan · Lalitpur
               </p>
               <p className="mt-1 text-lg font-semibold text-slate-900">Aarav Sharma</p>
               <p className="text-xs text-slate-600">Grade 11 - A · Science Stream</p>

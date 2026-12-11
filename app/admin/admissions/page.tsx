@@ -8,6 +8,8 @@ const initial = [
   { id: "INQ-02", name: "Sita Gurung", grade: "Grade 11 Management", score: "Scheduled", bs: "2083-01-14", ad: "Apr 27", stage: "Entrance" },
   { id: "INQ-03", name: "Bikash Tamang", grade: "Grade 11 Science", score: "91 / 100", bs: "2083-01-10", ad: "Apr 23", stage: "Enrolled" },
   { id: "INQ-04", name: "Anisha KC", grade: "Grade 11 Humanities", score: "—", bs: "2083-01-15", ad: "Apr 28", stage: "Follow-up" },
+  { id: "INQ-05", name: "Saurav Bhattarai", grade: "Grade 11 Science", score: "88 / 100", bs: "2083-01-11", ad: "Apr 24", stage: "Enrolled" },
+  { id: "INQ-06", name: "Rojina Maharjan", grade: "Grade 11 Management", score: "79 / 100", bs: "2083-01-13", ad: "Apr 26", stage: "Selected" },
 ];
 
 const pill = (stage: string) => {
@@ -41,11 +43,15 @@ export default function AdminAdmissionsPage() {
         </div>
         <div className="grid gap-1 p-4">
           <span className="text-xs text-slate-500">{t("Entrance Qualified", "प्रवेश परीक्षा उत्तीर्ण")}</span>
-          <span className="text-xl font-semibold text-slate-900">2</span>
+          <span className="text-xl font-semibold text-slate-900">
+            {rows.filter((r) => r.stage === "Selected" || r.stage === "Enrolled").length}
+          </span>
         </div>
         <div className="grid gap-1 p-4">
           <span className="text-xs text-slate-500">{t("Enrolled", "भर्ना सम्पन्न")}</span>
-          <span className="text-xl font-semibold text-slate-900">1</span>
+          <span className="text-xl font-semibold text-slate-900">
+            {rows.filter((r) => r.stage === "Enrolled").length}
+          </span>
         </div>
       </div>
 

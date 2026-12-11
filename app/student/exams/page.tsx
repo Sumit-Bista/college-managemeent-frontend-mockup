@@ -90,7 +90,7 @@ export default function StudentExamsPage() {
             </div>
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <span className="text-slate-600">Symbol / Roll</span>
-              <span className="font-mono text-xs font-medium text-slate-900">NBC-2083-1041 (Roll 01)</span>
+              <span className="font-mono text-xs font-medium text-slate-900">SVS-2083-1041 (Roll 01)</span>
             </div>
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <span className="text-slate-600">Class / Section</span>
@@ -98,7 +98,7 @@ export default function StudentExamsPage() {
             </div>
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <span className="text-slate-600">Exam Center</span>
-              <span className="font-medium text-slate-900">Northbridge Main Block</span>
+              <span className="font-medium text-slate-900">Sagarmatha Main Block</span>
             </div>
             {showAdmit && (
               <p className="rounded border border-emerald-200 bg-emerald-50 px-3 py-2 text-xs text-emerald-800">

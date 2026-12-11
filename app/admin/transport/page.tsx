@@ -5,13 +5,17 @@ import { usePrefs } from "@/components/PortalPrefs";
 const routes = [
   { route: "Route 1 — Kalanki / Swoyambhu", driver: "H. Tamang", phone: "9841-220114", students: "38 / 42", status: "On Route" },
   { route: "Route 2 — Baneshwor / Koteshwor", driver: "R. Magar", phone: "9841-339021", students: "41 / 42", status: "Parked" },
+  { route: "Route 3 — Maharajgunj / Lazimpat", driver: "D. Lama", phone: "9841-445210", students: "34 / 40", status: "On Route" },
   { route: "Route 4 — Lalitpur / Jawalakhel", driver: "S. Thapa", phone: "9851-118902", students: "35 / 40", status: "On Route" },
+  { route: "Route 5 — Bhaktapur / Thimi", driver: "K. Basnet", phone: "9841-552318", students: "39 / 42", status: "Parked" },
 ];
 
 const rooms = [
   { block: "Boys Hostel A", room: "Room 102", warden: "B. Bhandari", occupancy: "4 / 4" },
   { block: "Boys Hostel A", room: "Room 105", warden: "B. Bhandari", occupancy: "3 / 4" },
+  { block: "Boys Hostel A", room: "Room 108", warden: "B. Bhandari", occupancy: "4 / 4" },
   { block: "Girls Hostel B", room: "Room 201", warden: "K. Shrestha", occupancy: "4 / 4" },
+  { block: "Girls Hostel B", room: "Room 204", warden: "K. Shrestha", occupancy: "3 / 4" },
 ];
 
 export default function AdminTransportPage() {

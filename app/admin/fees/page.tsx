@@ -9,6 +9,8 @@ const ledger = [
   { receipt: "INV-4093", name: "Nora Chen", month: "Mangsir", billed: 8500, discount: 1000, paid: 7500, gateway: "ConnectIPS", bs: "2083-08-14", ad: "Nov 30", status: "Paid" },
   { receipt: "INV-4094", name: "Rohan Verma", month: "Kartik", billed: 8500, discount: 0, paid: 0, gateway: "—", bs: "2083-07-25", ad: "Nov 11", status: "Overdue" },
   { receipt: "INV-4095", name: "Liam Brooks", month: "Kartik", billed: 8500, discount: 0, paid: 8500, gateway: "Fonepay", bs: "2083-07-20", ad: "Nov 06", status: "Paid" },
+  { receipt: "INV-4096", name: "Pratiksha Thapa", month: "Mangsir", billed: 9000, discount: 2250, paid: 6750, gateway: "Fonepay", bs: "2083-08-16", ad: "Dec 02", status: "Paid" },
+  { receipt: "INV-4097", name: "Kritika Rai", month: "Kartik", billed: 8500, discount: 4250, paid: 4250, gateway: "eSewa", bs: "2083-07-18", ad: "Nov 04", status: "Paid" },
 ];
 
 const pill = (status: string) => {

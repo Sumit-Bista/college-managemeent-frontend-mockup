@@ -6,8 +6,11 @@ import { usePrefs } from "@/components/PortalPrefs";
 const days = [
   { bs: "2083-08-17", ad: "Dec 03", day: "Thursday", status: "Present", note: "All periods attended" },
   { bs: "2083-08-16", ad: "Dec 02", day: "Wednesday", status: "Present", note: "All periods attended" },
+  { bs: "2083-08-15", ad: "Dec 01", day: "Tuesday", status: "Present", note: "All periods attended" },
+  { bs: "2083-08-14", ad: "Nov 30", day: "Monday", status: "Present", note: "Attended Physics practical" },
   { bs: "2083-08-13", ad: "Nov 29", day: "Sunday", status: "Absent", note: "Approved medical leave" },
   { bs: "2083-08-12", ad: "Nov 28", day: "Saturday", status: "Holiday", note: "Weekly holiday" },
+  { bs: "2083-08-11", ad: "Nov 27", day: "Friday", status: "Present", note: "All periods attended" },
 ];
 
 export default function ParentsAttendancePage() {
@@ -15,6 +18,7 @@ export default function ParentsAttendancePage() {
   const [date, setDate] = useState("");
   const [reason, setReason] = useState("");
   const [leaves, setLeaves] = useState([
+    { bs: "2083-08-22", ad: "Dec 08", reason: "Family ceremony", status: "Pending" },
     { bs: "2083-08-13", ad: "Nov 29", reason: "Medical appointment", status: "Approved" },
   ]);
 

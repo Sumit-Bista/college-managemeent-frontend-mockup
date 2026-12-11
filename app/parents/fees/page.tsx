@@ -121,7 +121,7 @@ export default function ParentsFeesPage() {
             </button>
           </div>
           <p className="mt-1 text-xs text-slate-600">
-            Northbridge College · Student: Aarav Sharma (Grade 11 - A) · Paid via {invoices.find((i) => i.id === receipt)?.method} · Date: {d("2083-08-17", "Dec 03, 2026")}
+            Sagarmatha Vidya Sadan · Student: Aarav Sharma (Grade 11 - A) · Paid via {invoices.find((i) => i.id === receipt)?.method} · Date: {d("2083-08-17", "Dec 03, 2026")}
           </p>
         </section>
       )}

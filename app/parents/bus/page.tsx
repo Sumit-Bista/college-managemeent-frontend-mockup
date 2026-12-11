@@ -4,7 +4,7 @@ import { usePrefs } from "@/components/PortalPrefs";
 
 const alerts = [
   { bs: "2083-08-17 · 08:12 AM", ad: "Dec 03 · 08:12 AM", event: "Picked up from Jawalakhel Stop", status: "Completed" },
-  { bs: "2083-08-17 · 08:38 AM", ad: "Dec 03 · 08:38 AM", event: "Reached Northbridge College Gate", status: "Arrived" },
+  { bs: "2083-08-17 · 08:38 AM", ad: "Dec 03 · 08:38 AM", event: "Reached Sagarmatha Vidya Sadan Gate", status: "Arrived" },
   { bs: "2083-08-16 · 04:05 PM", ad: "Dec 02 · 04:05 PM", event: "Dropped at Jawalakhel Stop", status: "Completed" },
 ];
 

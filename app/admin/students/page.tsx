@@ -215,17 +215,20 @@ export default function AdminStudentsPage() {
 
   const displayRows = list
     .filter((s) => !schoolId || s.school_id === schoolId)
-    .map((s) => ({
-      id: s.id,
-      iemis: s.iemis || (s.roll_no != null ? String(s.roll_no) : s.id.slice(0, 8).toUpperCase()),
-      name: s.full_name,
-      email: s.email || "—",
-      group: s.grade ? (s.grade.startsWith("Grade") ? s.grade : `Grade ${s.grade}`) : s.enrollment_type || "—",
-      scholarship: s.scholarship || "—",
-      attendance: s.attendance || "—",
-      guardian: s.father_name || "—",
-      status: s.status || "Synced",
-    }));
+    .map((s) => {
+      const cls = classes.find((c) => c.id === s.class_id);
+      return {
+        id: s.id,
+        iemis: s.iemis || (s.roll_no != null ? String(s.roll_no) : s.id.slice(0, 8).toUpperCase()),
+        name: s.full_name,
+        email: s.email || "—",
+        group: cls?.display_name || (s.grade ? (s.grade.startsWith("Grade") ? s.grade : `Grade ${s.grade}`) : s.enrollment_type || "—"),
+        scholarship: s.scholarship || "—",
+        attendance: s.attendance || "—",
+        guardian: s.father_name || "—",
+        status: s.status || "Synced",
+      };
+    });
 
   const rows = displayRows.filter((s) => {
     const matchQ =

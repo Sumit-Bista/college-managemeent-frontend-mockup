@@ -5,7 +5,9 @@ import { usePrefs } from "@/components/PortalPrefs";
 const slots = [
   { time: "08:45 – 09:35", g11a: "Math (R108)", g11b: "English (R105)", g12a: "Physics (R204)", g12b: "Chemistry (Lab 1)" },
   { time: "09:45 – 10:35", g11a: "Physics (R204)", g11b: "Chemistry (Lab 1)", g12a: "Comp Sci (Lab 2)", g12b: "Math (R202)" },
+  { time: "10:35 – 11:15", g11a: "Nepali (R102)", g11b: "Accountancy (R107)", g12a: "Chemistry (Lab 1)", g12b: "English (R105)" },
   { time: "11:15 – 12:05", g11a: "English (R105)", g11b: "Math (R108)", g12a: "Statistics (R108)", g12b: "Physics (R204)" },
+  { time: "12:45 – 01:30", g11a: "Chemistry (Lab 1)", g11b: "Economics (R206)", g12a: "Math (R202)", g12b: "Nepali (R102)" },
   { time: "01:30 – 02:20", g11a: "Comp Sci (Lab 2)", g11b: "Biology (Lab 3)", g12a: "English (R105)", g12b: "Economics (R206)" },
 ];
 
