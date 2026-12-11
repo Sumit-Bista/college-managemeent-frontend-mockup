@@ -1,0 +1,233 @@
+@import "tailwindcss";
+
+:root {
+  --navy-950: #0F2A4A;
+  --navy-800: #1B4374;
+  --navy-600: #2D6692;
+  --navy-50: #EAF2F8;
+  --navy-surface: #F4F7FB;
+  --crimson-700: #9E1B22;
+  --crimson-600: #C42B33;
+  --crimson-50: #FDF2F2;
+  --gold-500: #C9972C;
+  --paper: #FAF9F6;
+  --ink: #1E293B;
+  --muted: #475569;
+  --line: #CBD5E1;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-display-serif), Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: var(--ink);
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+}
+
+@keyframes heroRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes lineReveal {
+  from {
+    opacity: 0;
+    transform: translateY(110%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes underlineSweep {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes marqueeScroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes panelIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-stagger-1,
+.hero-stagger-2,
+.hero-stagger-3,
+.hero-stagger-4 {
+  animation: heroRise 600ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-stagger-1 { animation-delay: 40ms; }
+.hero-stagger-2 { animation-delay: 130ms; }
+.hero-stagger-3 { animation-delay: 320ms; }
+.hero-stagger-4 { animation-delay: 410ms; }
+
+.hero-line-1,
+.hero-line-2,
+.hero-line-3 {
+  display: block;
+  animation: lineReveal 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-line-1 { animation-delay: 90ms; }
+.hero-line-2 { animation-delay: 180ms; }
+.hero-line-3 { animation-delay: 270ms; }
+
+.hero-underline {
+  transform-origin: left;
+  animation: underlineSweep 620ms cubic-bezier(0.16, 1, 0.3, 1) 480ms both;
+}
+
+.marquee-track {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.marquee-wrap:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.panel-enter {
+  animation: panelIn 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 550ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 550ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-img {
+  opacity: 0;
+  transform: scale(1.03);
+  transition: opacity 650ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 750ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-img-in {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.reveal-rule {
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1) 120ms;
+}
+
+.reveal-underline {
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 650ms cubic-bezier(0.16, 1, 0.3, 1) 200ms;
+}
+
+.reveal-rule-y {
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 720ms cubic-bezier(0.16, 1, 0.3, 1) 140ms;
+}
+
+.reveal-quote-1,
+.reveal-quote-2 {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 560ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 560ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-quote-1 { transition-delay: 180ms; }
+.reveal-quote-2 { transition-delay: 300ms; }
+
+.reveal-in .reveal-rule,
+.reveal-in .reveal-underline {
+  transform: scaleX(1);
+}
+
+.reveal-in .reveal-rule-y {
+  transform: scaleY(1);
+}
+
+.reveal-in .reveal-quote-1,
+.reveal-in .reveal-quote-2 {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-stagger-1,
+  .hero-stagger-2,
+  .hero-stagger-3,
+  .hero-stagger-4,
+  .hero-line-1,
+  .hero-line-2,
+  .hero-line-3,
+  .hero-underline,
+  .panel-enter {
+    animation: none;
+  }
+  .marquee-track {
+    animation: none;
+    width: auto;
+    flex-wrap: nowrap;
+    overflow: hidden;
+  }
+  .marquee-dupe {
+    display: none;
+  }
+  .reveal,
+  .reveal-img,
+  .reveal-rule,
+  .reveal-underline,
+  .reveal-rule-y,
+  .reveal-quote-1,
+  .reveal-quote-2 {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
